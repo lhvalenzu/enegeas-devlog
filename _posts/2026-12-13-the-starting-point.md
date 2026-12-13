@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Entry #0: Setting the Boundaries Before the First Step"
-date: 2026-12-13 12:30:00 -0300
+date: 2026-12-13 14:30:00 -0300
 tags: [devlog-and-criteria, architecture-and-code]
 ---
 

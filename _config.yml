@@ -1,8 +1,6 @@
 title: Enegeas Devlog
 description: Systems architecture, game loops, and solo development notes for Enegeas RPG.
-url: "https://lhvalenzu.github.io"
 baseurl: "/enegeas-devlog"
-theme: minima
 
 plugins:
   - jekyll-feed

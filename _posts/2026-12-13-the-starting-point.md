@@ -1,5 +1,8 @@
 ---
-
+layout: post
+title: "Entry #0: Setting the Boundaries Before the First Step"
+date: 2026-12-13 10:00:00 -0300
+tags: [devlog-and-criteria, architecture-and-code]
 ---
 
 Starting a solo RPG project comes with an immediate temptation: trying to build the entire world, every mechanic, and every edge case all at once.

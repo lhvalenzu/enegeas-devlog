@@ -1,7 +1,7 @@
 title: Enegeas Devlog
 description: Systems architecture, game loops, and solo development notes for Enegeas RPG.
 baseurl: "/enegeas-devlog"
-remote_theme: jekyll/minima
+theme: minima
 
 plugins:
   - jekyll-feed

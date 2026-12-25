@@ -14,11 +14,11 @@ Here I document architectural decisions, systemic loop design, scope control, an
     <li class="post-item">
       <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a>
       <div class="post-meta">
-        {{ post.date | date: "%B %d, %Y" }}
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %d, %Y" }}</time>
         {% if post.tags.size > 0 %}
-          —
+          <span>—</span>
           {% for tag in post.tags %}
-            <span class="tag">#{{ tag }}</span>
+            <span class="tag">{{ tag }}</span>
           {% endfor %}
         {% endif %}
       </div>

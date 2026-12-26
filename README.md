@@ -1,23 +1,25 @@
-# Enegeas Devlog
+### Enegeas Devlog
 
-Development log for **Enegeas RPG** — an isometric cosmic-horror industrial RPG built solo in Godot 4.
+Development log centered on **Enegeas RPG** - an isometric cosmic-horror industrial RPG built solo in Godot - alongside mods, universe-adjacent experiments, and unrelated projects.
 
-I started this repository to keep a public, grounded record of the early stages of the project before the initial reasoning gets buried under later iterations. Rather than posting polished trailers or weekly hype updates, I use this space to think through the work as it happens.
+I started this repository to keep a public, grounded record of how I build before early reasoning gets buried under later iterations. **Enegeas RPG** is the core anchor and gives the log its distinctive lens, but it is not the only thing in motion: I also maintain repositories for mods on existing games and other standalone builds that have nothing to do with the Enegeas universe.
+
+## A note on tone
+
+This isn't a typical lighthearted devlog. Some entries are practical notes on systems, modding, or architecture; others lean more reflective, dense, or philosophical depending on what the week actually demanded. I don't write to fit a format or chase traffic. I'd rather keep the log honest than smooth out the edges.
 
 ## What you'll find here
 
-- **System & loop design:** How rules, consequences, and spatial tension fit together.
-- **Architecture & Godot 4:** Decoupling logic from presentation, managing state, and keeping a solo codebase readable.
-- **Scope & criteria:** Why I cut features, what stays out of the first district, and how I decide what deserves time right now.
-- **Notes from the process:** Broader reflections on building solo, design references, and the realities of pacing a long-term project.
+- **System & loop design:** How rules, consequences, risk, and spatial tension fit together.
+- **Architecture & Godot 4:** Decoupling logic from presentation, managing state, and keeping solo codebases readable.
+- **Mods & external laboratories:** Notes from altering existing games - testing pacing, loot/rule weight, or constraints without turning every experiment into a full studio.
+- **Scope & other builds:** Why I cut features, what stays out of the first district, and lessons carried across Enegeas-adjacent and unrelated projects.
 
 ## What stays private
 
-This repo is only the public log. Source code, internal design docs, lore archives, and story spoilers stay in the private project repository.
+This repo is only the public log. Source code, internal design docs, lore archives, and story spoilers stay in the private project repositories.
 
-## Reading the log
-
-Posts are built with Jekyll and hosted on GitHub Pages. You can browse entries by topic using the tags (`architecture-and-code`, `systems-and-loops`, `devlog-and-criteria`).
+# 
 
 ---
 
